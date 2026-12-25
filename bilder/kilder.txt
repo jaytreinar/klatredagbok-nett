@@ -1,0 +1,9 @@
+Bildene i denne mappen er en del av appen Klatredagbok.
+
+Styrke og tøyning: Exercise data by RepDB (repdb.co). Gratis bruk i apper med synlig lenke.
+Bildene kan ikke deles videre som et eget bildesett. Vilkår: https://github.com/sergei-argutin/exercise-dataset
+Endret her: bakgrunnen er gjort litt bredere.
+
+Klatring og fingre: egne tegninger laget for Klatredagbok
+(buldring-lett, buldring-mengde, fire-buldringer, tauvegg, treningsbrett, treningsbrett-intervall, prosjekt, opp-og-ned,
+fingerbrett-foetter, fingerbrett-vekt, fingerbrett-hender, grep-fire, grep-tre, grep-to, loefteblokk).
