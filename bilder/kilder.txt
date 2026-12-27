@@ -6,4 +6,8 @@ Endret her: bakgrunnen er gjort litt bredere.
 
 Klatring og fingre: egne tegninger laget for Klatredagbok
 (buldring-lett, buldring-mengde, fire-buldringer, tauvegg, treningsbrett, treningsbrett-intervall, prosjekt, opp-og-ned,
-fingerbrett-foetter, fingerbrett-vekt, fingerbrett-hender, grep-fire, grep-tre, grep-to, loefteblokk).
+fingerbrett-foetter, fingerbrett-vekt, fingerbrett-hender, grep-fire, grep-tre, grep-to, loefteblokk, isometrisk-drag,
+abra-hc4, abra-o3, abra-m2, abra-f2, abra-b3, abra-f3).
+
+Skuldre og håndledd: egne tegninger laget for Klatredagbok
+(shoulder-rotation-prone, pec-stretch-prone, wrist-extensor-stretch).
