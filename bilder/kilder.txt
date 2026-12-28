@@ -1,13 +1,13 @@
-Bildene i denne mappen er en del av appen Klatredagbok.
+Bildene i denne mappen er en del av appen Matrisen.
 
 Styrke og tøyning: Exercise data by RepDB (repdb.co). Gratis bruk i apper med synlig lenke.
 Bildene kan ikke deles videre som et eget bildesett. Vilkår: https://github.com/sergei-argutin/exercise-dataset
 Endret her: bakgrunnen er gjort litt bredere.
 
-Klatring og fingre: egne tegninger laget for Klatredagbok
+Klatring og fingre: egne tegninger laget for Matrisen
 (buldring-lett, buldring-mengde, fire-buldringer, tauvegg, treningsbrett, treningsbrett-intervall, prosjekt, opp-og-ned,
 fingerbrett-foetter, fingerbrett-vekt, fingerbrett-hender, grep-fire, grep-tre, grep-to, loefteblokk, isometrisk-drag,
 abra-hc4, abra-o3, abra-m2, abra-f2, abra-b3, abra-f3).
 
-Skuldre og håndledd: egne tegninger laget for Klatredagbok
+Skuldre og håndledd: egne tegninger laget for Matrisen
 (shoulder-rotation-prone, pec-stretch-prone, wrist-extensor-stretch).
